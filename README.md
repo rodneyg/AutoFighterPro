@@ -65,3 +65,15 @@ YouTube recordings of AutoFighterPro from when the bot was publicly available:
 - [AutoFighterPro Bot](https://www.youtube.com/watch?v=XqONQQVOW9M), 2010
 - [Avansies With Autofighterpro from Rsbot.net.](https://www.youtube.com/watch?v=mdq78GC1ZPM), 2011
 - [Auto Fighter Pro Guide Runescape 75k exp per hour](https://www.youtube.com/watch?v=3xbhfX58D7A), 2011
+
+## Status
+
+<!-- STATUS:START -->
+Pull requests follow the PR standard (rules/PR_STANDARD_RULE.md in agent-queue).
+<!-- STATUS:END -->
+
+## What's new
+
+<!-- WHATS-NEW:START -->
+- 2026-12-04 ci(pr-standard): adopt the shared PR standard and README blocks
+<!-- WHATS-NEW:END -->
